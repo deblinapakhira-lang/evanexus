@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building EvaNexus: The Why, the Work, and What’s Next | EvaNexus</title>
+<meta name="description" content="EvaNexus builds shared knowledge about where promising education and workforce ideas stall between research and economic mobility, and what helps them move.">
+<meta property="og:title" content="Building EvaNexus: The Why, the Work, and What’s Next | EvaNexus">
+<meta property="og:description" content="EvaNexus builds shared knowledge about where promising education and workforce ideas stall between research and economic mobility, and what helps them move.">
+<meta property="og:image" content="https://evanexus.org/images/evanexus-share.png">
+<meta property="og:url" content="https://evanexus.org/building-evanexus">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div style="background: #FBF7F1; color: #2A1F16; font-family: 'IBM Plex Sans', -apple-system, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.6">
+
+<header style="position: sticky; top: 0; z-index: 10; background: #FBF7F1; border-bottom: 1px solid #E4D9C8">
+<nav aria-label="Main" style="max-width: 1140px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: 22px; color: #7A4F3A; text-decoration: none">Eva<span style="font-style: italic; color: #43593F">Nexus</span></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="index.html" style="color: #2A1F16; text-decoration: none; padding: 4px 0">Home</a>
+<div class="enx-dd" style="position: relative">
+<a href="resources.html" aria-haspopup="true" style="display: inline-flex; align-items: center; gap: 6px; color: #7A4F3A; text-decoration: none; padding: 4px 0; border-bottom: 1.5px solid #B85C3E;">Resources <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 3.5l3 3 3-3"></path></svg></a>
+<div class="enx-menu" style="position: absolute; top: 100%; left: -14px; padding-top: 10px; z-index: 20">
+<div style="display: flex; flex-direction: column; min-width: 230px; background: #FBF7F1; border: 1px solid #E4D9C8; border-radius: 3px; box-shadow: 0 8px 24px rgba(42, 31, 22, 0.1); padding: 6px">
+<a href="resources.html#blog" style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 3px; color: #2A1F16; text-decoration: none; font-size: 15px; font-weight: 500; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#7A4F3A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5l3 3L6 13H3v-3z"></path><path d="M9 4l3 3"></path></svg>Blog</a>
+<a href="resources.html#reports" style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 3px; color: #2A1F16; text-decoration: none; font-size: 15px; font-weight: 500; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#7A4F3A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 1.5h5.5L12.5 4.5V14.5H4z"></path><path d="M9.5 1.5v3h3M6 8h4.5M6 10.5h4.5"></path></svg>White Papers/Reports</a>
+<a href="resources.html#frameworks" style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 3px; color: #2A1F16; text-decoration: none; font-size: 15px; font-weight: 500; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#7A4F3A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="5" height="5"></rect><rect x="9" y="2" width="5" height="5"></rect><rect x="2" y="9" width="5" height="5"></rect><path d="M11.5 9v5M9 11.5h5"></path></svg>Frameworks</a>
+</div>
+</div>
+</div>
+<a href="advisory.html" style="color: #2A1F16; text-decoration: none; padding: 4px 0">Advisory</a>
+<a href="who-we-are.html" style="color: #2A1F16; text-decoration: none; padding: 4px 0">Who we are</a>
+<a href="connect.html" style="background: #2A1F16; color: #FBF7F1; text-decoration: none; padding: 10px 18px; border-radius: 3px; font-weight: 600; font-size: 14px">Connect with us</a>
+</div>
+</nav>
+</header>
+
+
+<article style="max-width: 760px; margin: 0 auto; padding: clamp(44px, 6vw, 72px) clamp(20px, 5vw, 64px) clamp(56px, 8vw, 96px)">
+<p style="margin: 0 0 22px; font-size: 15px"><a href="resources.html#blog" style="color: #7A4F3A; text-decoration: none">&larr; All resources</a></p>
+<p style="margin: 0 0 14px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7A4F3A">From the founder</p>
+<h1 style="margin: 0 0 18px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(34px, 4.4vw, 50px); line-height: 1.1; letter-spacing: -0.01em; color: #2A1F16">Building EvaNexus: The Why, the Work, and What’s Next</h1>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 0 0 22px; margin: 0 0 12px; border-bottom: 1px solid #E4D9C8">
+<p style="margin: 0; font-size: 15px; color: #4A3D30">Deblina Pakhira, Founder, EvaNexus · December 2026</p>
+<a href="reports/building-evanexus.pdf" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 500; color: #7A4F3A">Download PDF</a>
+</div>
+<h2 style="margin: 44px 0 16px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(25px, 2.6vw, 31px); line-height: 1.2; color: #2A1F16">Why I started EvaNexus</h2>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">I came to the United States as a first-generation immigrant student from South Asia, carrying big dreams and a quiet fear that I would not fit in. The systems around me were not designed with people like me in mind. My grandparents were freedom fighters, and since my childhood I have carried their conviction that meaningful work must put people first.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">After I began my undergraduate degree at the University of Central Missouri (UCM), I became the first woman elected president of its International Student Association. In that role, I worked with the student senate to reform student fees for international students. The reform passed, but only after a long process. That work taught me that even a clear, fair change can take a long time to move through a system.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">Later, as a teaching assistant at the University of Kansas, I saw how far scientific theory could sit from students’ real lives. That gap is a big reason I moved from cancer biomarker research into chemistry education research. Teaching in India helped me understand, for the first time, how household abuse, working after school, mental health, neurodiversity and privilege shape whether and how students learn.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">One moment from my first year at the Computer History Museum (CHM) stays with me. During a workshop, a student from a Title I school came up and asked if I had any food. He was too hungry to focus. Soon, other students came asking too. We talk about basic needs often, but in that room they decided whether learning could happen at all. After that, the program team made sure food was available throughout the day. The fix was simple, but it worked only because someone listened and acted on what students said.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">Each of these moments taught me the same lesson from a different side. Good ideas stall when they are built without the people they are meant to serve. That lesson led to EvaNexus. Eva means “life” in Hebrew, a reminder of what this work is for. I took a leap of faith to build an organization where, as my grandparents taught me, people come first and solutions are co-designed to work in their own context.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">Our conversations and co-design sessions have produced <a href="resources.html#reports" style="color: #7A4F3A">two reports</a>. Today I am sharing the next step, the <a href="resources.html#frameworks" style="color: #43593F; font-weight: 600">Translation Gap Map and Framework 0.1</a>.</p>
+<h2 style="margin: 44px 0 16px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(25px, 2.6vw, 31px); line-height: 1.2; color: #2A1F16">Beyond good ideas: following through together</h2>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">The problem is not a shortage of good ideas. Between a research finding and a learner’s career sits a long chain of handoffs. An idea moves from evidence to the decision to adopt, from adoption to implementation, from implementation to learner outcomes, and from there to employment and economic mobility.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">Each handoff passes an idea between organizations with different priorities, incentives, resources and relationships. When an idea stalls, it is tempting to blame a single sector or organization. In practice, the breakdowns usually happen between organizations, not inside one. Translation, the work of carrying an idea all the way to the people it is meant to serve, is a shared responsibility. Yet when everyone shares the work, it is easy for no one to own it or answer for the results.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">Cross-sector conversations and co-design are already happening in many places. What is often missing is what comes after. Too often, no one is accountable for putting co-designed solutions into practice, keeping them true to what communities asked for, and reporting back on what changed. EvaNexus exists to close that loop. Our next step is to find partner institutions ready to put co-designed solutions into practice with us, share openly what works and what does not, and revise together.</p>
+<h2 style="margin: 44px 0 16px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(25px, 2.6vw, 31px); line-height: 1.2; color: #2A1F16">What we heard from ten cross-sector leaders</h2>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">This fall, EvaNexus brought together ten leaders from education research, K–12, higher education, workforce development and economic development for a series of conversations and co-design sessions. Each leader shared a story of a promising idea that never quite reached the people it was meant to serve, and what prevented it from moving forward.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">The stories were concrete. Free STEM camps where nearly one-third of registered students never attended. A research-proven reading program that school districts struggled to staff and implement. Teachers who lost access to tools they relied on, without explanation. Families who learned about financial aid after they had already made their college decisions. A graduate who completed a master’s degree without the professional network to find a job in the field.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">Three findings stood out:</p>
+<ul style="margin: 0 0 24px; padding-left: 22px"><li style="margin: 0 0 12px; font-size: 18px; line-height: 1.7; color: #2A1F16"><strong style="font-weight: 600">Free, funded and proven is not enough.</strong> Programs stalled even with all three in place.</li><li style="margin: 0 0 12px; font-size: 18px; line-height: 1.7; color: #2A1F16"><strong style="font-weight: 600">Ideas stall when they are built without their users.</strong> Teachers, families and learners are brought in too late, or not at all.</li><li style="margin: 0 0 12px; font-size: 18px; line-height: 1.7; color: #2A1F16"><strong style="font-weight: 600">Asking is not the same as listening.</strong> People lose trust and disengage when their input leads to no change, or when no one tells them what changed because of it.</li></ul>
+<h2 style="margin: 44px 0 16px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(25px, 2.6vw, 31px); line-height: 1.2; color: #2A1F16">Inside the Translation Gap Map and Framework 0.1</h2>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">The Translation Gap Map and Framework 0.1 brings these findings together in one resource. The Gap Map helps us understand where and why translation breaks down. The Framework helps stakeholders identify where they can act.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">The Gap Map names five points where ideas stall between one stage and the next.</p>
+<ol style="margin: 0 0 24px; padding-left: 26px"><li style="margin: 0 0 12px; font-size: 18px; line-height: 1.7; color: #2A1F16"><strong style="font-weight: 600">Evidence to adoption.</strong> Proven in research, but hard to use in practice.</li><li style="margin: 0 0 12px; font-size: 18px; line-height: 1.7; color: #2A1F16"><strong style="font-weight: 600">Adoption to implementation.</strong> Adopted, but not carried out as intended.</li><li style="margin: 0 0 12px; font-size: 18px; line-height: 1.7; color: #2A1F16"><strong style="font-weight: 600">Implementation to learner outcomes.</strong> Offered, but not reaching the intended learners.</li><li style="margin: 0 0 12px; font-size: 18px; line-height: 1.7; color: #2A1F16"><strong style="font-weight: 600">Learner outcomes to employment.</strong> Learners finish school or training, but can’t find jobs in their field.</li><li style="margin: 0 0 12px; font-size: 18px; line-height: 1.7; color: #2A1F16"><strong style="font-weight: 600">Employment to economic mobility.</strong> Learners find jobs, but those jobs don’t lead to lasting financial stability or a path to advance (not examined in depth in the two sessions).</li></ol>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">The map also reveals why these gaps persist. Six underlying conditions contribute to them. Two of them, designing without users and input without follow-through, echo the findings above. The other four are incentives that reward different things, trust-building that goes unfunded, framing that overlooks people’s lived experiences, and communication that misses its intended audience. When the same condition appears across multiple gaps, addressing it can help strengthen the whole system, not just one program.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">The Framework translates these findings into practical steps for six stakeholder groups. These are researchers and developers, funders, district and college leaders, policymakers and public agencies, employers and industry, and program, outreach and community partners. Each step identifies the gap it helps address, making it easier for a superintendent, employer or program officer to see where they can contribute and what they can do.</p>
+<h2 style="margin: 44px 0 16px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(25px, 2.6vw, 31px); line-height: 1.2; color: #2A1F16">Why version 0.1</h2>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">The “0.1” is deliberate. These are not finished or validated tools. They are a starting point, built from what practitioners and researchers see on the ground. The next step is to test them in practice. As partner institutions join us to put these solutions to work, we will track what changes, and bring what we learn back into the next version. Each version will grow from cross-sector conversations, research and co-design, and from what happens when solutions meet real classrooms, campuses and workplaces.</p>
+<h2 style="margin: 44px 0 16px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(25px, 2.6vw, 31px); line-height: 1.2; color: #2A1F16">What comes next</h2>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">In 2027, EvaNexus will build on these early findings with people across research, education, workforce and industry, alongside the learners and families these efforts are meant to serve.</p>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">We will focus on three connected areas. They are the adoption of AI and education technology, access to meaningful STEM opportunities, and the link between short-term credentials and employment.</p>
+<h2 style="margin: 44px 0 16px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(25px, 2.6vw, 31px); line-height: 1.2; color: #2A1F16">An invitation</h2>
+<p style="margin: 0 0 20px; font-size: 18px; line-height: 1.7; color: #2A1F16">I invite you to explore the <a href="resources.html#frameworks" style="color: #43593F; font-weight: 600">Translation Gap Map and Framework 0.1</a>. If you recognize your own work in these gaps, or see a solution we have missed, I would love to hear from you at <a href="mailto:contact@evanexus.org" style="color: #7A4F3A">contact@evanexus.org</a>. If your organization would like to join a future conversation or co-design session, or help put these solutions into practice, please reach out.</p>
+<blockquote style="margin: 36px 0; padding: 24px 28px; background: #F5EEE4; border-radius: 3px"><p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-style: italic; font-size: 22px; line-height: 1.5; color: #43593F">Good ideas deserve more than a promising beginning. It takes listening, shared responsibility and a commitment to follow through to help them reach the people they are meant to serve.</p></blockquote>
+<p style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; color: #2A1F16">Deblina Pakhira</p><p style="margin: 2px 0 0; font-size: 15px; color: #6B6560">Founder, EvaNexus</p>
+</article>
+
+<footer style="border-top: 1px solid #E4D9C8; padding: 40px 0">
+<div style="max-width: 1140px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-size: 14px; color: #6B6560">
+<span>© 2026 EvaNexus · <a href="mailto:contact@evanexus.org" style="color: #6B6560; text-decoration: none">contact@evanexus.org</a></span>
+<div style="display: flex; flex-wrap: wrap; gap: 22px">
+<a href="resources.html" style="color: #6B6560; text-decoration: none">Resources</a>
+<a href="advisory.html" style="color: #6B6560; text-decoration: none">Advisory</a>
+<a href="who-we-are.html" style="color: #6B6560; text-decoration: none">Who we are</a>
+<a href="connect.html" style="color: #6B6560; text-decoration: none">Connect with us</a>
+</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
